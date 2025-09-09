@@ -1,0 +1,13 @@
+git branch -M main
+git push -u origin main
+
+venv/
+.pylintrc
+__pycache__/
+
+.vscode
+.idea
+.env
+
+db.sqlite3
+media/
